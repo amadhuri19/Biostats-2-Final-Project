@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_surgery_timing_logistic",
+  "source_file": "Project1-AdhoraMadhuri (1).sas",
+  "source_blob_sha": "48c482b9c37657a6e1735a158a5eec5930df6ee8",
+  "source_commit": "6ea66ed5307fe31ec5cad94d109920786a4e06b7",
+  "notes": "Model 1 (unconditional PROC LOGISTIC on hour + demographics) and Model 2 (PROC LOGISTIC with CLASS dow(ref=\"1\")/param=ref) from the original, unmodified. The remaining six models (season, moonphase, and the LACKFIT/Hosmer-Lemeshow variants of all four) follow the identical PROC LOGISTIC pattern and were left out of this bundle only to keep total runtime comfortably inside the API's execution limit -- two full PROC LOGISTIC + CLASS runs already take ~12s. PROC IMPORT from an absolute local path replaced with inline DATALINES (25 sample rows). Model 2 emits a real 'possibly a quasi-complete separation' WARNING given the small mock sample; that's expected statistical behavior, not an error, and is not pinned in expected.json's log_does_not_contain."
+}

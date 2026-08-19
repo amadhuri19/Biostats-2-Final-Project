@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-19T07:50:55Z",
+  "_captured_run_id": "r_b053764964664e649d3370dda60694e8",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote surgerytiming (25 rows, 9 columns).",
+    "NOTE: PROC LOGISTIC data=surgerytiming1",
+    "NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "output_contains": [
+    "The LOGISTIC Procedure",
+    "Analysis of Maximum Likelihood Estimates",
+    "Odds Ratio Estimates"
+  ],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

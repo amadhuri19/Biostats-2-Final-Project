@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T07:50:55Z",
+  "_captured_run_id": "r_b75b9e5da77c46599a336eea84f9a9f3",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote surgerytiming (25 rows, 9 columns).",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot3.svg"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
