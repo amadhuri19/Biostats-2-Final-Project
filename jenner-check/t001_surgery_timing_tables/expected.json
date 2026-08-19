@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T07:50:55Z",
+  "_captured_run_id": "r_222c775ed7c04823ad6c444bbedfee7c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote surgerytiming (25 rows, 9 columns).",
+    "NOTE: FORMAT genderf defined (2 ranges).",
+    "NOTE: FORMAT dowf defined (5 ranges).",
+    "NOTE: PROC TABULATE"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

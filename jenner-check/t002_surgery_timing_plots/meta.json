@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_surgery_timing_plots",
+  "source_file": "Project1-AdhoraMadhuri (1).sas",
+  "source_blob_sha": "48c482b9c37657a6e1735a158a5eec5930df6ee8",
+  "source_commit": "6ea66ed5307fe31ec5cad94d109920786a4e06b7",
+  "notes": "All four PROC SGPLOT calls (box plot of hour by complication; clustered bar charts of complication by day of week / season / moon phase), titles, axis labels and keylegends unmodified from the original. PROC IMPORT from an absolute local path replaced with inline DATALINES (25 sample rows). Produces 4 PNG + 4 SVG files under ods_output/; no listing output, which is expected for SGPLOT-only runs."
+}

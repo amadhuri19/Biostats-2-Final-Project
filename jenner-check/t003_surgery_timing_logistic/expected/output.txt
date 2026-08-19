@@ -1,0 +1,147 @@
+            The LOGISTIC Procedure            
+              Model Information               
+
+Data Set                   WORK.SURGERYTIMING1
+Response Variable          complication       
+Number of Response Levels  2                  
+Model                      binary logit       
+Optimization Technique     Fisher's scoring   
+
+Number of Observations Read        25
+Number of Observations Used        25
+
+              Response Profile              
+  Probability modeled is complication='1'   
+
+Ordered Value  complication  Total Frequency
+-------------  ------------  ---------------
+            1  0                          15
+            2  1                          10
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+               Model Fit Statistics                
+
+Criterion  Intercept Only  Intercept and Covariates
+---------  --------------  ------------------------
+AIC                35.651                    33.525
+SC                 36.869                    39.620
+-2 Log L           33.651                    23.525
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio     10.1252         4      0.0384
+Score                 9.0059         4      0.0610
+Wald                  6.5722         4      0.1603
+
+                 Analysis of Maximum Likelihood Estimates                 
+
+Parameter        DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------  --------------  ---------------  ----------
+Intercept         1   -8.7673          3.6342           5.8199      0.0158
+hour              1   -0.0938          0.2602           0.1300      0.7184
+gender            1   -0.1267          1.0669           0.0141      0.9054
+race              1    0.7566          0.7206           1.1024      0.2937
+age               1    0.1492          0.0822           3.2965      0.0694
+
+                Odds Ratio Estimates                
+
+                          95% Wald Confidence Limits
+Effect    Point Estimate                            
+--------  --------------  ------------  ------------
+hour               0.910         0.547         1.516
+gender             0.881         0.109         7.130
+race               2.131         0.519         8.750
+age                1.161         0.988         1.364
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      83.3  Somers' D     0.667
+Percent Discordant      16.7  Gamma         0.667
+Percent Tied             0.0  Tau-a         0.333
+Pairs                    150  c             0.833
+
+            The LOGISTIC Procedure            
+              Model Information               
+
+Data Set                   WORK.SURGERYTIMING1
+Response Variable          complication       
+Number of Response Levels  2                  
+Model                      binary logit       
+Optimization Technique     Fisher's scoring   
+
+Number of Observations Read        25
+Number of Observations Used        25
+
+              Response Profile              
+  Probability modeled is complication='1'   
+
+Ordered Value  complication  Total Frequency
+-------------  ------------  ---------------
+            1  0                          15
+            2  1                          10
+
+                 Class Level Information                  
+
+                               Design Variables
+Class     Value                                           
+--------  --------  --------  --------  --------  --------
+dow       1                0         0         0         0
+          2                1         0         0         0
+          3                0         1         0         0
+          4                0         0         1         0
+          5                0         0         0         1
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+Model Fit Statistics
+
+Criterion     Value
+---------  --------
+AIC          28.129
+-2 Log L     12.129
+SC           37.880
+
+                      Analysis of Maximum Likelihood Estimates                      
+
+Parameter                  DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------  --------  --------------  ---------------  ----------
+Intercept                   1   -6.4227          4.0402           2.5271      0.1119
+dow        2                1    3.8559          2.1868           3.1092      0.0779
+dow        3                1   -0.2223          2.3330           0.0091      0.9241
+dow        4                1    1.6782          1.9423           0.7466      0.3876
+dow        5                1    2.1823          1.9218           1.2895      0.2561
+gender                      1   -0.0118          1.1730           0.0001      0.9920
+race                        1    0.8162          0.8897           0.8415      0.3590
+age                         1    0.0580          0.0653           0.7889      0.3744
+
+                 Odds Ratio Estimates                 
+
+                            95% Wald Confidence Limits
+Effect      Point Estimate                            
+----------  --------------  ------------  ------------
+dow 2 vs 1          47.272         0.650      >999.999
+dow 3 vs 1           0.801         0.008        77.506
+dow 4 vs 1           5.356         0.119       241.058
+dow 5 vs 1           8.867         0.205       383.338
+gender               0.988         0.099         9.847
+race                 2.262         0.395        12.935
+age                  1.060         0.932         1.204
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      97.3  Somers' D     0.947
+Percent Discordant       2.7  Gamma         0.947
+Percent Tied             0.0  Tau-a         0.473
+Pairs                    150  c             0.973
+
